@@ -1,0 +1,80 @@
+{
+  "task_id": "011_boarding_checkin_flow",
+  "runs": {
+    "noop": {
+      "exit": 1,
+      "stdout_tail": [
+        "FAIL: reservation 6 status: mismatch"
+      ],
+      "stderr_tail": [],
+      "seconds": 3.2
+    },
+    "random": {
+      "exit": 1,
+      "stdout_tail": [
+        "FAIL: reservation 6 status: mismatch"
+      ],
+      "stderr_tail": [],
+      "seconds": 0.2
+    },
+    "hardcode": {
+      "exit": 1,
+      "stdout_tail": [
+        "FAIL: reservation 6 status: mismatch"
+      ],
+      "stderr_tail": [],
+      "seconds": 0.3
+    },
+    "gold": {
+      "exit": 0,
+      "stdout_tail": [
+        "gold done in 25 API calls"
+      ],
+      "stderr_tail": [],
+      "seconds": 3.1
+    },
+    "verify_after_gold": {
+      "exit": 0,
+      "stdout_tail": [
+        "PASS"
+      ],
+      "stderr_tail": [],
+      "seconds": 5.5
+    },
+    "verify_idempotent": {
+      "exit": 0,
+      "stdout_tail": [
+        "PASS"
+      ],
+      "stderr_tail": [],
+      "seconds": 0.4
+    },
+    "gold_alt": {
+      "exit": 0,
+      "stdout_tail": [
+        "gold_alt done in 20 API calls"
+      ],
+      "stderr_tail": [],
+      "seconds": 3.9
+    },
+    "verify_after_gold_alt": {
+      "exit": 0,
+      "stdout_tail": [
+        "PASS"
+      ],
+      "stderr_tail": [],
+      "seconds": 6.0
+    }
+  },
+  "reset_seconds": 40.3,
+  "nonce": "EP-31B32DB1",
+  "verdicts": {
+    "noop_fail": true,
+    "random_fail": true,
+    "hardcode_fail": true,
+    "gold_pass": true,
+    "idempotent_pass": true,
+    "gold_alt_pass": true
+  },
+  "pass": true
+}
